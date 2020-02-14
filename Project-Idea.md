@@ -4,7 +4,7 @@ For our initial work , we follow this architecture.
 
 ![](https://user-images.githubusercontent.com/1871941/74315470-7ccb4580-4d45-11ea-90d0-f430240e6dfe.jpeg)
 
-The UX flow is as follow.
+The UX flow is as follows
 
 - Initially the a new user would signup and then login.
 - Once they logs in , they will be able to see an app dashboard where they will be allowed to enter a date and zip code for which they need the weather.
