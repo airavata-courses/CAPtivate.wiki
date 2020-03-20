@@ -50,6 +50,9 @@
    kubectl apply -f post-process.yaml
    kubectl apply -f ui.yaml
    ```
+   You will be able to check the deployed application by using the url from ui deployment of
+   `kubectl get services`
+
 
   ### Run the application on VM Kubernetes cluster
 
