@@ -90,3 +90,17 @@
 ### Current Deployed application 
 
 You can find the current deployment here  - [http://149.165.168.90:31703](http://149.165.168.90:31703)
+
+### Continuous Integration and Continuous deployment
+
+CI/CD is implemented through travis and a remote jenkins server. Each service have their own deployment branch as follows and the respective travis scripts can be found in `.travis.yml` in root of respective branches.
+
+##### Deployment branches
+ - `deploy/api-gateway`
+ - `deploy/user-management`
+ - `deploy/session-management`
+ - `deploy/post-process`
+ - `deploy/user-interface`
+ - `deploy/model-execution`
+ - `deploy/data-retrieval`
+
