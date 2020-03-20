@@ -6,7 +6,7 @@
  git clone https://github.com/airavata-courses/CAPtivate.git
  ```
 
-  ### Run the application with Docker
+  ### Run the application with Docker locally
 
   #### Software Requirements
 
