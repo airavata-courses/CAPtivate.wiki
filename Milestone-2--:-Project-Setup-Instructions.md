@@ -60,7 +60,8 @@
   #### Steps to run the application
  1. Run the following commands in the kubectl prompt, in the given order.
 
-    ```sh
+```sh
+
    kubectl apply -f zookeeper.yaml
    kubectl apply -f kafka.yaml
    kubectl apply -f api-gateway.yaml
@@ -70,4 +71,5 @@
    kubectl apply -f model-execution.yaml
    kubectl apply -f post-process.yaml
    kubectl apply -f ui.yaml
-   ```
+
+```
