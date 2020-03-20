@@ -4,6 +4,10 @@ Download or pull the repository in to your local machine. The following steps de
 git clone https://github.com/airavata-courses/CAPtivate.git
 ```
 
+```sh
+git checkout release/project1-0.0.1
+```
+
 ### Kafka and Zookeper Server Setup
 
 Start Kafka and Zookeper servers by running the command root of repository
