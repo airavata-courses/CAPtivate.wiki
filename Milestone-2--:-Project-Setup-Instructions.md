@@ -77,3 +77,7 @@
    kubectl apply -f ui.yaml
 
 ```
+
+### Current Deployed application 
+
+[http://149.165.168.90:31703](http://149.165.168.90:31703)
