@@ -26,7 +26,7 @@
 
   You can check the service running at using browser of your choice
   ```
-  localhost:3000
+  http://localhost:3000
   ```
 
   ### Run the application with Docker + Kubernetes on local machine
