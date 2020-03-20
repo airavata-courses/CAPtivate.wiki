@@ -16,13 +16,18 @@
  1. Go to the folder containing the code in the command prompt.
  2. Run the application using the following command.
    ```sh
-   docker-compose up -d
+   docker-compose up
    ```
 
-  To check if images are cuilt in your local machine in Docker using the following command.
+  To check if images are built in your local machine in Docker using the following command.
    ```
    docker image ls
    ```
+
+  You can check the service running at using browser of your choice
+  ```
+  localhost:3000
+  ```
 
   ### Run the application with Docker + Kubernetes on local machine
 
@@ -32,8 +37,7 @@
  - [Kubernetes](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
 
   #### Steps
- 1. Run Zookeeper and Kafka -
-   Go to the ```deployments``` folder in your directory containing the code.
+ 1. Go to the ```deployments``` folder in your directory containing the code.
  2. Run the following commands in a command prompt.
    ```sh
    kubectl apply -f zookeeper.yaml
