@@ -6,4 +6,4 @@ Welcome to the CAPtivate wiki!
 
 3. [Project Idea](https://github.com/airavata-courses/CAPtivate/wiki/Project-Idea)
 
-4. [Milestone 2 - Project Setup]()
+4. [Milestone 2 - Project Setup](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-2--:-Project-Setup-Instructions)
