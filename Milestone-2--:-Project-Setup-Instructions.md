@@ -42,6 +42,8 @@
    ```sh
    kubectl apply -f zookeeper.yaml
    kubectl apply -f kafka.yaml
+   kubectl apply -f db.yaml
+   kubectl apply -f services.yaml
    kubectl apply -f api-gateway.yaml
    kubectl apply -f user-management.yaml
    kubectl apply -f session-management.yaml
@@ -73,6 +75,8 @@
 
    kubectl apply -f zookeeper.yaml
    kubectl apply -f kafka.yaml
+   kubectl apply -f db.yaml
+   kubectl apply -f services.yaml
    kubectl apply -f api-gateway.yaml
    kubectl apply -f user-management.yaml
    kubectl apply -f session-management.yaml
