@@ -1,4 +1,4 @@
-#### Project Setup Instructions
+#### Milestone 2 - Project Setup Instructions
 
   Download or pull the repository in to your local machine. 
 
