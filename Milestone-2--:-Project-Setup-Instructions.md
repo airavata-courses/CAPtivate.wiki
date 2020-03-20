@@ -80,4 +80,4 @@
 
 ### Current Deployed application 
 
-[http://149.165.168.90:31703](http://149.165.168.90:31703)
+You can find the current deployment here  - [http://149.165.168.90:31703](http://149.165.168.90:31703)
