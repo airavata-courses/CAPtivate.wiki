@@ -55,11 +55,13 @@
 
   #### Requirements
 
-  - Kubernetes cluster set up on the VM machine 
+  - Kubernetes cluster set up on the VMs in jetstream
 
  
   #### Steps to set up VM Cluster
- **[TO DO]**
+  
+  We have setup one master node and 2 worker nodes of kubernetes in three VMs . We followed this 
+  [https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04) guide to setup the cluster and the files related to the setup using ansible can be found [here](https://github.com/airavata-courses/CAPtivate/tree/master/docs/kube-cluster)
 
   #### Steps to run the application
  1. Run the following commands in the kubectl prompt, in the given order.
