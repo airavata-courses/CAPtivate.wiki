@@ -1,9 +1,11 @@
 Welcome to the CAPtivate wiki!
 
-1. [Milestone 1 - Project Setup](https://github.com/airavata-courses/CAPtivate/wiki/Project-Setup-Instructions)
+1. [Project Idea](https://github.com/airavata-courses/CAPtivate/wiki/Project-Idea)
 
-2. [Contributing Guidelines](https://github.com/airavata-courses/CAPtivate/wiki/Contributing-Guidelines)
+2. [Milestone 1 - Project Setup](https://github.com/airavata-courses/CAPtivate/wiki/Project-Setup-Instructions)
 
-3. [Project Idea](https://github.com/airavata-courses/CAPtivate/wiki/Project-Idea)
+3. [Milestone 2 - Project Setup](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-2--:-Project-Setup-Instructions)
 
-4. [Milestone 2 - Project Setup](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-2--:-Project-Setup-Instructions)
+4. [Contributing Guidelines](https://github.com/airavata-courses/CAPtivate/wiki/Contributing-Guidelines)
+
+
