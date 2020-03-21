@@ -135,11 +135,11 @@ openstack server add floating ip <VM-worker2> <your.ip.number.here>
 
 Now we have the VMs ready. To set up the Kubernetes system we will run some Ansible playbooks.
 
- ####Prerequisites:
+ #### Prerequisites:
 
- -Docker
+ - Docker
 
- -Ubuntu server/machine : This server acts as an Ansible control node which we will use to connect to and control Ansible hosts (Ansible hosts are our created VM's) over SSH. Your Ansible control node can either be your local machine or a server dedicated to running Ansible.
+ - Ubuntu server/machine : This server acts as an Ansible control node which we will use to connect to and control Ansible hosts (Ansible hosts are our created VM's) over SSH. Your Ansible control node can either be your local machine or a server dedicated to running Ansible.
 
 Make sure you are a non root user and have an SSH key setup. You can follow the [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-ansible-on-ubuntu-18-04#step-1-%E2%80%94-installing-ansible) for further clarifications
 
