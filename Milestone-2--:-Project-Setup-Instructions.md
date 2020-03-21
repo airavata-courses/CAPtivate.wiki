@@ -144,7 +144,7 @@ Now we have the VMs ready. To set up the Kubernetes system we will run some Ansi
 Make sure you are a non root user and have an SSH key setup. You can follow the [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-ansible-on-ubuntu-18-04#step-1-%E2%80%94-installing-ansible) for further clarifications
 
 
-Steps to install Ansible:
+ #### Steps to install Ansible:
 
 1. Setup Ansible
 
