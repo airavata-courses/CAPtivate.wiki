@@ -135,7 +135,7 @@ openstack server add floating ip <VM-worker2> <your.ip.number.here>
 
 Now we have the VMs ready. To set up the Kubernetes system we will run some Ansible playbooks.
 
-####Prerequisites:
+ ####Prerequisites:
 
  -Docker
 
