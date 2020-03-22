@@ -220,7 +220,15 @@ You should see the master and worker nodes working now.
 
 
   #### Steps to run the application
- 1. Run the following commands in the kubectl prompt, in the given order.
+
+ 1. Clone the repository
+```sh
+   git clone https://github.com/airavata-courses/CAPtivate.git
+```
+
+ 2. `cd deployments`
+
+ 3. Run the following commands in the kubectl prompt, in the given order.
 
 ```sh
 
