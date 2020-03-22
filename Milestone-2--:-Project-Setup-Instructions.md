@@ -250,6 +250,8 @@ You can find the current deployment here  - [http://149.165.168.90:31703](http:/
 
 CI/CD is implemented through travis and a remote jenkins server. Each service have their own deployment branch as follows and the respective travis scripts can be found in `.travis.yml` in root of respective branches.
 
+Jenkins build status and pipeline can be verified from http://149.165.169.77:8080/ Username: rakoduru Password : rasmitha
+
 ##### Deployment branches
  - `deploy/api-gateway`
  - `deploy/user-management`
