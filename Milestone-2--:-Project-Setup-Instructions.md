@@ -226,7 +226,7 @@ You should see the master and worker nodes working now.
    git clone https://github.com/airavata-courses/CAPtivate.git
 ```
 
- 2. `cd deployments`
+ 2. `cd CAPtivate/deployments`
 
  3. Run the following commands in the kubectl prompt, in the given order.
 
