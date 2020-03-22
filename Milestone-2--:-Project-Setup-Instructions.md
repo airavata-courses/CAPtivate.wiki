@@ -189,11 +189,7 @@ Once the ping is success copy the kube-cluster folder to your Ubuntu server/mach
 
 Download the kube-cluster folder from https://github.com/airavata-courses/CAPtivate/tree/master/docs/kube-cluster
 
-Now just replace the IP adresses of the master and worke VM's with the IP adresses of the VM's you created in the hosts file (~/kube-cluster/hosts).
-
-```
-master ansible_host=149.165.170.200 ansible_user=ubuntu ansible_ssh_private_key_file=~/openstack/tg865486-api-key
-```
+Now just replace the IP adresses of the master and worker VM's with the IP adresses of the VM's you created in the hosts file (~/kube-cluster/hosts).
 
 Now you are all set to run the ansible playbooks. Say yes to adding the fingerprint 3 times. (once for each of the VMs)
 
