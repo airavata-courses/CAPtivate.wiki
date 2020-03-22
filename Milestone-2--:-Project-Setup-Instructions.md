@@ -192,7 +192,7 @@ Download the kube-cluster folder from https://github.com/airavata-courses/CAPtiv
 Now just replace the IP adresses of the master and worke VM's with the IP adresses of the VM's you created in the hosts file (~/kube-cluster/hosts).
 
 ```
-master ansible_host=149.165.170.200 ansible_user=ubuntu ansible_ssh_private_key_file=~/openstack/pika-pika-api-key
+master ansible_host=149.165.170.200 ansible_user=ubuntu ansible_ssh_private_key_file=~/openstack/tg865486-api-key
 ```
 
 Now you are all set to run the ansible playbooks. Say yes to adding the fingerprint 3 times. (once for each of the VMs)
