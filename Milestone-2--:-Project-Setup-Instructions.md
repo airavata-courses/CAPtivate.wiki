@@ -58,6 +58,8 @@
 
   ### Run the application on VM Kubernetes cluster
 
+  #### Current master node IP - `149.165.168.90`
+
   #### Requirements
 
   - Kubernetes cluster set up on the VMs in jetstream
