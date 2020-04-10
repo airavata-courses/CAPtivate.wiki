@@ -6,8 +6,8 @@ Welcome to the CAPtivate wiki!
 
 3. [Milestone 2 - Project Setup](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-2--:-Project-Setup-Instructions)
 
-4. [Contributing Guidelines](https://github.com/airavata-courses/CAPtivate/wiki/Contributing-Guidelines)
+4. [Milestone 3.1 - Project Proposal](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-3.1-:-Project-Proposal)
 
-5. [Milestone 3.1 - Project Proposal](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-3.1-:-Project-Proposal)
+5. [Contributing Guidelines](https://github.com/airavata-courses/CAPtivate/wiki/Contributing-Guidelines)
 
 
