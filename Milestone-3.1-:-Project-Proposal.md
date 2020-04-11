@@ -22,3 +22,5 @@ Finally, we plan to test the implementations by creating user traffic to our app
 
 
 ## Communication links
+
+[Discussion link](https://airavata.slack.com/archives/G011J4WRPFU)
