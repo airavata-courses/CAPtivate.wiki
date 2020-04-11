@@ -3,8 +3,8 @@
 The following issues are some of the known issues of our current Project:
 
 1. Latency Problem: The message broker (Kafka) in our application might sometimes take more time to initialize and by the time everything is up and running we might lose the request.
-These type of issues are difficult to debug since this might also happen due to an invalid query.
-2. Deployment : In our current deployment process it is not possible to upgrade the version of any micro-service with out zero downtime.
+These types of issues are difficult to debug since this might also happen due to an invalid query.
+2. Deployment: In our current deployment process it is not possible to upgrade the version of any micro-service without zero downtime.
 3. Database Persistence:
 4. Eventual Consistency:
 
@@ -12,14 +12,14 @@ These type of issues are difficult to debug since this might also happen due to 
 
 To solve the latency issues we have to monitor the performance of the code, analyze errors, and trace each service request in our application. Service mesh frameworks such as Istio provide built-in distributed tracing features and eliminate the need to change our code.
 
-We plan to solve the deployment issues using different deployment strategies like blue-green deployment, canary deployment using Istio a sevice mesh platform.
+We plan to solve the deployment issues using different deployment strategies like blue-green deployment, canary deployment using Istio a service mesh platform.
 
 
 ## Implementation plan
 
-For the initial phase we plan to deploy proxies (Sidecar-Envoy implementation) with our application and test the communication between the services.
-We than plan to extend this proxy implementation and implement blue-green deployment and canary deployment using Istio.
-Finally we plan to test the implementations by creating user traffic to our application.
+For the initial phase, we plan to deploy proxies (Sidecar-Envoy implementation) with our application and test the communication between the services.
+We then plan to extend this proxy implementation and implement blue-green deployment and canary deployment using Istio.
+Finally, we plan to test the implementations by creating user traffic to our application.
 
 
 ## Communication links
