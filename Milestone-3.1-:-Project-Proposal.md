@@ -6,17 +6,11 @@ The following issues are some of the known issues of our current Project:
 
 2. **Latency Problem and errors**: The message broker (Kafka) in our application might sometimes take more time to initialize and by the time everything is up and running we might lose the request. These types of issues are difficult to debug since this might also happen due to an invalid query.
 
-3. Database Persistence: 
-4. Eventual Consistency:
+## Proposed Solutions
 
-## Proposed Solution
+- We plan to solve the deployment issues using different deployment strategies like blue-green deployment, canary deployment using Istio a service mesh platform. Additionally we also plan to explore and implement strategies similar to locks to do safe upgrade of a service.
 
-
-We plan to solve the deployment issues using different deployment strategies like blue-green deployment, canary deployment using Istio a service mesh platform. Additionally we also plan to explore and implement strategies similar to locks to do safe upgrade of a service.
-
-To solve the latency issues we have to monitor the performance of the code, analyze errors, and trace each service request in our application. Service mesh frameworks such as Istio provide built-in distributed tracing features and eliminate the need to change our code.
-
-
+- To solve the latency issues we have to monitor the performance of the code, analyze errors, and trace each service request in our application. Service mesh frameworks such as Istio provide built-in distributed tracing features and eliminate the need to change our code.
 
 ## Implementation plan
 
