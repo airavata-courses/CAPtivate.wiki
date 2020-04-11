@@ -2,9 +2,9 @@
 
 The following issues are some of the known issues of our current Project:
 
-1. Deployment: In our current deployment process it is not possible to upgrade the version of any micro-service without zero downtime. In addition to that, Upgrading of a service doesn't take into the request that is currently being handled by it. This leads to problems of having from requests in incomplete state forever.
+1. **Deployment**: In our current deployment process it is not possible to upgrade the version of any micro-service without zero downtime. In addition to that, Upgrading of a service doesn't take into the request that is currently being handled by it. This leads to problems of having from requests in incomplete state forever.
 
-2. Latency Problem and errors: The message broker (Kafka) in our application might sometimes take more time to initialize and by the time everything is up and running we might lose the request. These types of issues are difficult to debug since this might also happen due to an invalid query.
+2. **Latency Problem and errors**: The message broker (Kafka) in our application might sometimes take more time to initialize and by the time everything is up and running we might lose the request. These types of issues are difficult to debug since this might also happen due to an invalid query.
 
 3. Database Persistence: 
 4. Eventual Consistency:
