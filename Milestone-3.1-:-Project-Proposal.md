@@ -2,7 +2,7 @@
 
 The following issues are some of the known issues of our current Project:
 
-1. Latency Problem: The message broker (Kafka) in our application might sometimes take more time to initialize and by the time everything is up and running we might loose the request.
+1. Latency Problem: The message broker (Kafka) in our application might sometimes take more time to initialize and by the time everything is up and running we might lose the request.
 These type of issues are difficult to debug since this might also happen due to an invalid query.
 2. Deployment : In our current deployment process it is not possible to upgrade the version of any micro-service with out zero downtime.
 3. Database Persistence:
