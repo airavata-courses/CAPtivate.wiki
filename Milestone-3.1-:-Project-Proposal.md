@@ -14,12 +14,16 @@ The following issues are some of the known issues of our current Project:
 
 ## Implementation plan
 
-For the initial phase, we plan to deploy proxies (Sidecar-Envoy implementation) with our application and test the communication between the services.
+For the initial phase we plan to improve our deployment strategy using Istio, to start with setup Istio and Envoy as its sidecar proxy .
+1. First, test the new version end-to-end in production. 
+2. Inject sidecar proxies transparently into our  application pods.
+3. Enable Istio transparently on all micro-services.
+4. Configure the traffic to enter through an Istio ingress gateway instead of accessing the application from outside via Kubernetes Ingress gateway.
+5. Now, Implement the different deployment strategies using Istio.
 
-We then plan to extend this proxy implementation and implement blue-green deployment and canary deployment using Istio.
-
-Finally, we plan to test the implementations by creating user traffic to our application.
-
+Further we plan to implement the built-in Istio's distributed tracing features to solve the latency issues.
+1. We plan to study and implement various options that Istio provides like Zipkin, Jaeger and Lightstep for tracing backend and configure proxies to send trace spans.
+Distributed tracing enables to track a request through mesh that is distributed across multiple services.This allows a deeper understanding about request latency, serialization and parallelism via visualization.
 
 ## Communication links
 
