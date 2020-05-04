@@ -18,4 +18,10 @@ Initially we had goals to tackle only the problems related to Deployment and err
 
 [Discussion link](https://airavata.slack.com/archives/G011J4WRPFU)
 
-Doubts related to problems that we tried to solve was discussed during the class hours and Professors helped us to get a deeper insight about the problems the that we tried to tackle and pointed us to right technologies to explore in order to come up with solutions
+Doubts related to problems that we tried to solve was discussed during the class hours and Professors helped us to get a deeper insight about the problems the that we tried to tackle and pointed us to right technologies to explore in order to come up with solutions.
+
+### Methodology:
+
+* We came to understand that many of the problems that we were facing could be solved by using the idea of service meshes from the class lecture - [https://courses.airavata.org/slides/Spring2020-CS649-ServiceMesh.pdf](https://courses.airavata.org/slides/Spring2020-CS649-ServiceMesh.pdf). 
+* Since our application has already cloud native, we figured out that many issues can just be solved by using intelligent routing strategies and rollouts.
+* So we tried exploring different tools like Istio and LinkerD which can used to create service mesh through sidecar injection. 
