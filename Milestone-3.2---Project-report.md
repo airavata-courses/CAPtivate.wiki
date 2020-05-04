@@ -54,6 +54,10 @@ Results for circuit breaker with Jmeter test for 1000 users per second
 
 ![circuit-break-grafana](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/circuit-breaking-2.png)
 
+Jmeter result
+
+![jmeter](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/jmeter_table_circuitbr.PNG)
+
 ### Evaluation:
 
 Steps to reproduce our experiments can be found in [here](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-3.2-:-Setup) 
