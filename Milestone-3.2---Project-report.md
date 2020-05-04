@@ -123,6 +123,6 @@ Steps to reproduce our experiments can be found in [here](https://github.com/air
 
   * [https://github.com/airavata-courses/CAPtivate/pull/118](https://github.com/airavata-courses/CAPtivate/pull/118)
 
-* **Shubhangi Shrivastava**
+* **Shubhangi Shrivastava**  
 
- * [https://github.com/airavata-courses/CAPtivate/pull/126](https://github.com/airavata-courses/CAPtivate/pull/126)
+  * [https://github.com/airavata-courses/CAPtivate/pull/126](https://github.com/airavata-courses/CAPtivate/pull/126)
