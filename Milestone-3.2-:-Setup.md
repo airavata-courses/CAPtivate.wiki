@@ -6,7 +6,7 @@ If not please follow the information mentioned [here](https://github.com/airavat
 
 * ssh into your master vm containing kubernetes installed and project deployed
 
-```
+```sh
 git clone https://github.com/airavata-courses/CAPtivate.git
 
 git checkout deploy/user-interface
