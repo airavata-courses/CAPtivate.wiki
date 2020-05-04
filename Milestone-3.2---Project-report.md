@@ -45,3 +45,19 @@ Steps to reproduce our experiments can be found in [here](https://github.com/air
 ### Conclusions and Outcomes:
 
 ### Team Member Contributions: 
+
+* **Adithya Selvaprithiviraj**
+
+  * [https://github.com/airavata-courses/CAPtivate/pull/123](https://github.com/airavata-courses/CAPtivate/pull/123)
+
+  * [https://github.com/airavata-courses/CAPtivate/pull/124](https://github.com/airavata-courses/CAPtivate/pull/124)
+
+  * [https://github.com/airavata-courses/CAPtivate/pull/128](https://github.com/airavata-courses/CAPtivate/pull/128]
+
+  * [https://github.com/airavata-courses/CAPtivate/pull/118](https://github.com/airavata-courses/CAPtivate/pull/118) - Co-author commit 
+
+  * [https://github.com/airavata-courses/CAPtivate/issues/113](https://github.com/airavata-courses/CAPtivate/issues/113)
+
+* **Rasmitha Koduru**
+
+* **Shubhangi Shrivastava**
