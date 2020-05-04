@@ -37,10 +37,41 @@ Once this is done, assuming that the microservices are up and running, we can in
 kubectl delete pods --all
 ```
 
+#### Setup virtual gateway
+
+```sh
+kubectl apply -f mesh-gateway.yaml
+```
+
 #### Canary deployment
+
+```sh
+cd CAPtivate/deployments
+kubectl apply -f ui.yaml
+kubectl apply -f ui-destination-rules.yaml
+kubectl apply -f ui-vs-traffic.yaml
+```
+
+Make requests in browser to the Nodeport of the ingress gateway to check the results  
 
 #### Custom Content Delivery
 
-#### Blue Green Deployment
+```sh
+cd CAPtivate/deployments
+kubectl apply -f ui-ab-deployment.yaml
+kubectl apply -f ui-ab-destination.yaml
+kubectl apply -f ui-AB-service.yaml
+```
+
+Make requests in browser with browser agent as Chrome and Safari to the Nodeport of the ingress gateway to check the results  
 
 #### Circuit Breaking
+
+```sh
+cd CAPtivate/deployments
+kubectl apply -f ui.yaml
+kubectl apply -f ui-destination-rules.yaml
+kubectl apply -f ui-destination-w-circuit-breaker.yaml
+```
+
+The results from the circuit breaker installation can be checked by running the jmeter tests in `CAPtivate/deployments/Istio-UI.jmx` and observing the dashboard in kiali and grafana dashboards
