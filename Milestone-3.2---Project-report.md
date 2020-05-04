@@ -50,13 +50,16 @@ Kiali graph visualisation
   *Canary Deployment*
 
     1. Create a Gateway for the system using the mesh-gateway.yaml file. We open up the gateway to all hosts. This gateway creates the istio-ingress gateway of our system.  
-    2. Create virtual services for microservices and connect virtual services to the gateway.  
-    3. Create different version of the service and upload it to the docker hub. We changed the UI service home page welcome message to identify the difference between both the versions.  
-    4. Add one more deployment with the new version of ui in the ui.yaml file and attached it to the same UI service. 
-    5. Now add the destination rules file (ui-destination-rules.yaml) to route the traffic to different versions of the service.  
-    6. Test the new version by passing less traffic and ensure that the new version does not break and gradually increase the traffic. This can be configured in the ui-vs-traffic.yaml  
 
-* **Zero Downtime deployment**
+    2. Create virtual services for microservices and connect virtual services to the gateway.  
+
+    3. Create different version of the service and upload it to the docker hub. We changed the UI service home page welcome message to identify the difference between both the versions.  
+
+    4. Add one more deployment with the new version of ui in the ui.yaml file and attached it to the same UI service.  
+
+    5. Now add the destination rules file (ui-destination-rules.yaml) to route the traffic to different versions of the service.  
+
+    6. Test the new version by passing less traffic and ensure that the new version does not break and gradually increase the traffic. This can be configured in the ui-vs-traffic.yaml  
 
 * **Custom routing based on header information** 
 
