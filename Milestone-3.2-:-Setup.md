@@ -11,3 +11,16 @@ git clone https://github.com/airavata-courses/CAPtivate.git
 
 git checkout deploy/user-interface
 ``` 
+
+#### Setup Istio
+
+
+#### Inject side car
+
+#### Canary deployment
+
+#### Custom Content Delivery
+
+#### Blue Green Deployment
+
+#### Circuit Breaking
