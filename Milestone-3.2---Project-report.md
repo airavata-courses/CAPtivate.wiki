@@ -30,6 +30,9 @@ Doubts related to problems that we tried to solve was discussed during the class
 
 * Setup Istio and inject sidecar proxies
 
+Kiali visualisation
+
+![kiali-graph](https://github.com/airavata-courses/CAPtivate/blob/release/project-3.2/docs/Istio-Images/kiali_overall.PNG)
 
 * **Zero Downtime deployment**
 
