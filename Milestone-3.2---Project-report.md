@@ -57,6 +57,8 @@ Initially we manually injected sidecar to the services and tested it on the VM. 
 
   6. Test the new version by passing less traffic and ensure that the new version does not break and gradually increase the traffic. This can be configured in the ui-vs-traffic.yaml  
 
+  7. As a prototype we have done all our experimental implementations with the UI microservice of our system.
+
 **Integrating Observability/Monitoring  Tools**
 
 Grafana is a general purpose dashboard and graph composer. It's focused on providing rich ways to visualize time series metrics, mainly though graphs but supports other ways to visualize data through a pluggable panel architecture. And Kiali is used Service mesh observability and configuration. It is an observability console for Istio with service mesh configuration capabilities. It helps to understand the structure of the service mesh by inferring the topology, and also provides the health of the mesh.
@@ -76,7 +78,7 @@ Kiali graph visualisation
 ![kiali-graph](https://github.com/airavata-courses/CAPtivate/blob/release/project-3.2/docs/Istio-Images/kiali_overall.PNG)
 
 
-*Distributed Tracing*
+**Distributed Tracing**
 
 Istio leverages Envoy’s distributed tracing feature to provide tracing integration out of the box. Specifically, Istio provides options to install various tracing backend and configure proxies like Zipkin, Jaeger and Lightstep to send trace spans to them automatically.
 We have configured Jaeger as tracing backend for our application to visualize the request traces
@@ -92,8 +94,12 @@ Steps:
 
 Link : https://istio.io/faq/distributed-tracing/
 
+**Zero downtime deployments**
 
-* **Custom routing based on header information** 
+We were able to achieve zero downtime manual deployment of our UI service. This was possible by following the blue green deployment technique and adjusting the weightage of the blue and green deployments in the virtual services using Istio. 
+
+
+**Custom routing based on header information** 
 
 We implemented custom content delivery with use of virtual services and destination rules in Istio. We were able to achieve this by routing the traffic from the virtual gateway to different virtual services by matching on the header field of the request that was received.
 
@@ -103,7 +109,7 @@ Result from chrome
 Result from safari
 ![Safari](https://user-images.githubusercontent.com/1871941/80937104-c30ece80-8da1-11ea-97c8-d28aa2e3e8bb.png)
 
-* **Handling Server Overloads**
+**Handling Server Overloads**
 
 Handling the overload of servers was done by implementing circuit breaker rules in the destination routes. we managed to limit the maximum number of incoming requests and number of error that I can take place within a second . once the threshold is reached, circuit breaker comes into picture and returns 503 error and prevent crashing of our system.
 
