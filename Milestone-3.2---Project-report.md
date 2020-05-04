@@ -1,0 +1,21 @@
+## Final Problem Statement
+
+The following issues are some of the known issues of our current Project (Milestone 2) :
+
+1. **Deployment**: In our deployment process it is impossible to upgrade the version of any micro-service with zero downtime. In addition to that, Upgrading of a service doesn't take into account of the requests that are currently being handled by it. This leads to problems of having some requests in incomplete state forever.
+
+2. **Overloading of servers** : There is a limitation in number of requests that our microservices can handle (introduced manually to mimic real systems) and since these systems can't infinitely scale horizontally , there is a issue of overloading of CPU leading to complete failure of the system leading to loss of data.
+
+3. **Customised content delivery** : The content that is delivered through the service is same for all the users and it is inconvenient to give different urls for different target users to deliver different content. We wanted to show some specific screens only for specific kind of users.
+
+4. **Latency and errors**: The message broker (Kafka) in our application might sometimes take more time to initialize and by the time everything is up and running we might lose the request. These types of issues are difficult to debug since this might also happen due to an invalid query.
+
+### Differences from Initial Problem Statement: 
+
+Initially we had goals to tackle only the problems related to Deployment and errors. Since we had additional time to contribute, we have tried to solve some problems related to overloading of servers and also delivering custom content to users.
+
+### Problem Statement Development: 
+
+[Discussion link](https://airavata.slack.com/archives/G011J4WRPFU)
+
+Doubts related to problems that we tried to solve was discussed during the class hours and Professors helped us to get a deeper insight about the problems the that we tried to tackle and pointed us to right technologies to explore in order to come up with solutions
