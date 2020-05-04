@@ -8,6 +8,10 @@ Welcome to the CAPtivate wiki!
 
 4. [Milestone 3.1 - Project Proposal](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-3.1-:-Project-Proposal)
 
-5. [Contributing Guidelines](https://github.com/airavata-courses/CAPtivate/wiki/Contributing-Guidelines)
+5. [Milestone 3.2 - Setup]()
+
+5. [Milestone 3.2 - Report]()
+
+7. [Contributing Guidelines](https://github.com/airavata-courses/CAPtivate/wiki/Contributing-Guidelines)
 
 
