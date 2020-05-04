@@ -1,6 +1,6 @@
 ## Final Problem Statement
 
-The following issues are some of the known issues of our current Project (Milestone 2) :
+The following issues are some of the known issues of our Project from Milestone 2 :
 
 1. **Deployment**: In our deployment process it is impossible to upgrade the version of any micro-service with zero downtime. In addition to that, Upgrading of a service doesn't take into account of the requests that are currently being handled by it. This leads to problems of having some requests in incomplete state forever.
 
