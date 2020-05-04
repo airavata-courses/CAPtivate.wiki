@@ -35,6 +35,12 @@ Doubts related to problems that we tried to solve was discussed during the class
 
 * **Custom routing based on header information** 
 
+Result from chrome
+![chrome](https://user-images.githubusercontent.com/1871941/80937091-af636800-8da1-11ea-82c7-af68d32f85e7.png)
+
+Result from safari
+![Safari](https://user-images.githubusercontent.com/1871941/80937104-c30ece80-8da1-11ea-97c8-d28aa2e3e8bb.png)
+
 * **Handling Server Overloads**
 
 Circuit breaker visualisation in kiali
