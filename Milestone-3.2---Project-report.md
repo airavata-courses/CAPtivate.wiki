@@ -55,9 +55,6 @@ Results for circuit breaker with Jmeter test for 1000 users per second
 
 Steps to reproduce our experiments can be found in [here](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-3.2-:-Setup) 
 
-
-### Conclusions and Outcomes:
-
 ### Team Member Contributions: 
 
 * **Adithya Selvaprithiviraj**
