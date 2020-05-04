@@ -30,11 +30,11 @@ Doubts related to problems that we tried to solve was discussed during the class
 
 * Setup Istio and inject sidecar proxies
 
-  *Initial Setup*
+**Initial Setup**
 
      1. Install Istio. Intitially we installed istio using helm but we faced issues in sidecar injection and accessing kiali dashboard. Hence, we uninstalled and used istioctl to install.
 
-  *Service Mesh Integration*
+**Service Mesh Integration**
 
      1. Enable Sidecar injection into our system and inject a sidecar (envoy proxy) into every microservice pod.
 Initially we manually injected sidecar to the services and tested it on the VM. Once we ensured that everything is working we enabled automatic injection.
@@ -42,24 +42,56 @@ Initially we manually injected sidecar to the services and tested it on the VM. 
 We had issues with automatic sidecar injection due to the problems in istio installation.
 
 
+**Canary Deployment**
+  
+  1. Create a Gateway for the system using the mesh-gateway.yaml file. We open up the gateway to all hosts. This gateway creates the istio-ingress gateway of our system.  
+
+  2. Create virtual services for microservices and connect virtual services to the gateway.  
+
+  3. Create different version of the service and upload it to the docker hub. We changed the UI service home page welcome message to identify the difference between both the versions.  
+  
+  4. Add one more deployment with the new version of ui in the ui.yaml file and attached it to the same UI service.  
+
+  5. Now add the destination rules file (ui-destination-rules.yaml) to route the traffic to different versions of the service.  
+
+  6. Test the new version by passing less traffic and ensure that the new version does not break and gradually increase the traffic. This can be configured in the ui-vs-traffic.yaml  
+
+*Integrating Observability/Monitoring  Tools*
+
+Grafana is a general purpose dashboard and graph composer. It's focused on providing rich ways to visualize time series metrics, mainly though graphs but supports other ways to visualize data through a pluggable panel architecture.
+Kiali is Service mesh observability and configuration. It is an observability console for Istio with service mesh configuration capabilities. It helps to understand the structure of the service mesh by inferring the topology, and also provides the health of the mesh.
+
+We have installed the demo profile for istio which provides kiali, grafana and tracing options.
+
+1. Enable kiali. To access it through public IP change the service to NodePort.
+
+2. We followed similar steps for grafana also.
+
+3. Aceess Kiali from http://149.165.168.90:31821/kiali/ (username: admin, password; admin) and grafana from http://149.165.168.90:30894/
+
+
 Kiali graph visualisation
 
 ![kiali-graph](https://github.com/airavata-courses/CAPtivate/blob/release/project-3.2/docs/Istio-Images/kiali_overall.PNG)
 
 
-  *Canary Deployment*
+*Distributed Tracing*
 
-    1. Create a Gateway for the system using the mesh-gateway.yaml file. We open up the gateway to all hosts. This gateway creates the istio-ingress gateway of our system.  
+Istio leverages Envoy’s distributed tracing feature to provide tracing integration out of the box. 
+Specifically, Istio provides options to install various tracing backend and configure proxies like Zipkin, Jaeger and Lightstep to send trace spans to them automatically.
+We have configured Jaeger as tracing backend for our application to visualize the request traces
+****add link to jaeger dashboard and Steps to setup Jaeger dashboard 
 
-    2. Create virtual services for microservices and connect virtual services to the gateway.  
+For Envoy-based tracing integrations, Envoy (the sidecar proxy) sends tracing information directly to jaeger on behalf of the applications being proxied.
 
-    3. Create different version of the service and upload it to the docker hub. We changed the UI service home page welcome message to identify the difference between both the versions.  
+Steps:
 
-    4. Add one more deployment with the new version of ui in the ui.yaml file and attached it to the same UI service.  
+1. Generates request IDs and trace headers (i.e. X-B3-TraceId) for requests as they flow through the proxy
+2. Generates trace spans for each request based on request and response metadata (i.e. response time)
+3. Sends the generated trace spans to the tracing backends(jaeger)
+4. Forwards the trace headers to the proxied application.
+Link : https://istio.io/faq/distributed-tracing/
 
-    5. Now add the destination rules file (ui-destination-rules.yaml) to route the traffic to different versions of the service.  
-
-    6. Test the new version by passing less traffic and ensure that the new version does not break and gradually increase the traffic. This can be configured in the ui-vs-traffic.yaml  
 
 * **Custom routing based on header information** 
 
