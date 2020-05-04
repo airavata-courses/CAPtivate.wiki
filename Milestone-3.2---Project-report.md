@@ -32,18 +32,18 @@ Doubts related to problems that we tried to solve was discussed during the class
 
 **Initial Setup**
   
-  * Install Istio. Intitially we installed istio using helm but we faced issues in sidecar injection and accessing kiali dashboard. Hence, we uninstalled and used istioctl to install.
+  * Intitially we installed istio using helm but we faced issues in sidecar injection and accessing kiali dashboard. Hence, we uninstalled and used istioctl to install.
 
 **Service Mesh Integration**
 
- * Enable Sidecar injection into our system and inject a sidecar (envoy proxy) into every microservice pod.
+Enabling Sidecar injection into our system and inject a sidecar (envoy proxy) into every microservice pod.
  
-Initially we manually injected sidecar to the services and tested it on the VM. Once we ensured that everything is working we enabled automatic injection.
-
-We had issues with automatic sidecar injection due to the problems in istio installation.
+Initially we manually injected sidecar to the services and tested it on the VM. Once we ensured that everything is working we enabled automatic injection. We had issues with automatic sidecar injection due to the problems in istio installation.
 
 
 **Canary Deployment**
+  
+  To achieve canary deployment we followed the following rules
   
   1. Create a Gateway for the system using the mesh-gateway.yaml file. We open up the gateway to all hosts. This gateway creates the istio-ingress gateway of our system.  
 
@@ -57,10 +57,9 @@ We had issues with automatic sidecar injection due to the problems in istio inst
 
   6. Test the new version by passing less traffic and ensure that the new version does not break and gradually increase the traffic. This can be configured in the ui-vs-traffic.yaml  
 
-*Integrating Observability/Monitoring  Tools*
+**Integrating Observability/Monitoring  Tools**
 
-Grafana is a general purpose dashboard and graph composer. It's focused on providing rich ways to visualize time series metrics, mainly though graphs but supports other ways to visualize data through a pluggable panel architecture.
-Kiali is Service mesh observability and configuration. It is an observability console for Istio with service mesh configuration capabilities. It helps to understand the structure of the service mesh by inferring the topology, and also provides the health of the mesh.
+Grafana is a general purpose dashboard and graph composer. It's focused on providing rich ways to visualize time series metrics, mainly though graphs but supports other ways to visualize data through a pluggable panel architecture. And Kiali is used Service mesh observability and configuration. It is an observability console for Istio with service mesh configuration capabilities. It helps to understand the structure of the service mesh by inferring the topology, and also provides the health of the mesh.
 
 We have installed the demo profile for istio which provides kiali, grafana and tracing options.
 
@@ -68,8 +67,9 @@ We have installed the demo profile for istio which provides kiali, grafana and t
 
 2. We followed similar steps for grafana also.
 
-3. Aceess Kiali from http://149.165.168.90:31821/kiali/ (username: admin, password; admin) and grafana from http://149.165.168.90:30894/
+3. Access Kiali from [http://149.165.168.90:31821/kiali/](http://149.165.168.90:31821/kiali/) (username: admin, password; admin) and grafana from [http://149.165.168.90:30894/](http://149.165.168.90:30894/)
 
+4. The service can be accessed from [http://149.165.168.90:31674/](http://149.165.168.90:31674/)
 
 Kiali graph visualisation
 
@@ -78,10 +78,8 @@ Kiali graph visualisation
 
 *Distributed Tracing*
 
-Istio leverages Envoy’s distributed tracing feature to provide tracing integration out of the box. 
-Specifically, Istio provides options to install various tracing backend and configure proxies like Zipkin, Jaeger and Lightstep to send trace spans to them automatically.
+Istio leverages Envoy’s distributed tracing feature to provide tracing integration out of the box. Specifically, Istio provides options to install various tracing backend and configure proxies like Zipkin, Jaeger and Lightstep to send trace spans to them automatically.
 We have configured Jaeger as tracing backend for our application to visualize the request traces
-****add link to jaeger dashboard and Steps to setup Jaeger dashboard 
 
 For Envoy-based tracing integrations, Envoy (the sidecar proxy) sends tracing information directly to jaeger on behalf of the applications being proxied.
 
@@ -91,10 +89,13 @@ Steps:
 2. Generates trace spans for each request based on request and response metadata (i.e. response time)
 3. Sends the generated trace spans to the tracing backends(jaeger)
 4. Forwards the trace headers to the proxied application.
+
 Link : https://istio.io/faq/distributed-tracing/
 
 
 * **Custom routing based on header information** 
+
+We implemented custom content delivery with use of virtual services and destination rules in Istio. We were able to achieve this by routing the traffic from the virtual gateway to different virtual services by matching on the header field of the request that was received.
 
 Result from chrome
 ![chrome](https://user-images.githubusercontent.com/1871941/80937091-af636800-8da1-11ea-82c7-af68d32f85e7.png)
@@ -103,6 +104,8 @@ Result from safari
 ![Safari](https://user-images.githubusercontent.com/1871941/80937104-c30ece80-8da1-11ea-97c8-d28aa2e3e8bb.png)
 
 * **Handling Server Overloads**
+
+Handling the overload of servers was done by implementing circuit breaker rules in the destination routes. we managed to limit the maximum number of incoming requests and number of error that I can take place within a second . once the threshold is reached, circuit breaker comes into picture and returns 503 error and prevent crashing of our system.
 
 Circuit breaker visualisation in kiali
 
@@ -121,6 +124,11 @@ Circuit breaking with 503 response
 ![503-jmeter](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/jmeter_circuit_breaking.PNG)
 
 ![traces](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/jaeger_request_tracing.PNG)
+
+
+### Conclusions and learnings
+
+Overall we got a really deep understanding of the service mesh technology and side-car injection and how it can be potentially used to address multitudes of problems that we face in an application having cloud native microservice architecture. We also understood how this opens up a whole new paradigm of thinking about web applications. Overall we had an 
 
 ### Evaluation:
 
