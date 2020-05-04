@@ -40,3 +40,8 @@ Doubts related to problems that we tried to solve was discussed during the class
 ### Evaluation:
 
 Steps to reproduce our experiments can be found in [here](https://github.com/airavata-courses/CAPtivate/wiki) 
+
+
+### Conclusions and Outcomes:
+
+### Team Member Contributions: 
