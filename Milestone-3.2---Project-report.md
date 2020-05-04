@@ -31,12 +31,13 @@ Doubts related to problems that we tried to solve was discussed during the class
 * Setup Istio and inject sidecar proxies
 
 **Initial Setup**
-
-     1. Install Istio. Intitially we installed istio using helm but we faced issues in sidecar injection and accessing kiali dashboard. Hence, we uninstalled and used istioctl to install.
+  
+  * Install Istio. Intitially we installed istio using helm but we faced issues in sidecar injection and accessing kiali dashboard. Hence, we uninstalled and used istioctl to install.
 
 **Service Mesh Integration**
 
-     1. Enable Sidecar injection into our system and inject a sidecar (envoy proxy) into every microservice pod.
+ * Enable Sidecar injection into our system and inject a sidecar (envoy proxy) into every microservice pod.
+ 
 Initially we manually injected sidecar to the services and tested it on the VM. Once we ensured that everything is working we enabled automatic injection.
 
 We had issues with automatic sidecar injection due to the problems in istio installation.
