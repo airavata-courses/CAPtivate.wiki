@@ -32,7 +32,7 @@ Doubts related to problems that we tried to solve was discussed during the class
 
   *Initial Setup*
 
-     1. Install Istio. We first installed using Helm charts and work with it. But, it leads to some issues with Grafana and Kiali due to version incompatibility problems. Hence, we remove that and use istioctl cmd tool to install Istio into our project.
+     1. Install Istio. Intitially we installed istio using helm but we faced issues in sidecar injection and accessing kiali dashboard. Hence, we uninstalled and used istioctl to install.
 
   *Service Mesh Integration*
 
