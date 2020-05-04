@@ -37,7 +37,13 @@ Doubts related to problems that we tried to solve was discussed during the class
 
 * **Handling Server Overloads**
 
+Circuit breaker visualisation in kiali
+
 ![Circuit-breaking-kiali](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/circuit-breaking.png)
+
+Results for circuit breaker with Jmeter test for 1000 users per second
+
+![circuit-break-grafana](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/circuit-breaking-2.png)
 
 ### Evaluation:
 
