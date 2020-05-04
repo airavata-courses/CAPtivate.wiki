@@ -18,7 +18,7 @@ Initially we had goals to tackle only the problems related to Deployment and err
 
 [Discussion link](https://airavata.slack.com/archives/G011J4WRPFU)
 
-Doubts related to problems that we tried to solve was discussed during the class hours and Professors helped us to get a deeper insight about the problems the that we tried to tackle and pointed us to right technologies to explore in order to come up with solutions.
+Doubts related to problems that we tried to solve was discussed during the class hours and Professors helped us to get a deeper insight about the problems that we tried to tackle and pointed us to right technologies to explore in order to come up with solutions.
 
 ### Methodology:
 
