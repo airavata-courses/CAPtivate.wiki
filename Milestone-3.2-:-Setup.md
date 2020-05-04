@@ -9,7 +9,7 @@ If not please follow the information mentioned [here](https://github.com/airavat
 ```sh
 git clone https://github.com/airavata-courses/CAPtivate.git
 
-git checkout deploy/user-interface
+git checkout release/project-3.2
 ``` 
 
 #### Setup Istio
