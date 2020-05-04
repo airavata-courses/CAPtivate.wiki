@@ -12,7 +12,7 @@ The following issues are some of the known issues of our Project from Milestone 
 
 ### Differences from Initial Problem Statement: 
 
-Initially we had goals to tackle only the problems related to Deployment and errors. Since we had additional time to contribute, we have tried to solve some problems related to overloading of servers and also delivering custom content to users.
+Initially we had goals to tackle only the problems related to Deployment and errors. Since we had additional time to contribute, we have additionally tried to solve some problems related to overloading of servers and also delivering custom content to users.
 
 ### Problem Statement Development: 
 
