@@ -30,6 +30,18 @@ Doubts related to problems that we tried to solve was discussed during the class
 
 * Setup Istio and inject sidecar proxies
 
+  *Initial Setup*
+
+     1. Install Istio. We first installed using Helm charts and work with it. But, it leads to some issues with Grafana and Kiali due to version incompatibility problems. Hence, we remove that and use istioctl cmd tool to install Istio into our project.
+
+*Service Mesh Integration*
+
+  1. Enable Sidecar injection into our system and inject a sidecar (envoy proxy) into every microservice pod.
+Initially we manually injected sidecar to the services and tested it on the VM. Once we ensured that everything is working we enabled automatic injection.
+
+We had issues with automatic sidecar injection due to the problems in istio installation.
+
+
 Kiali graph visualisation
 
 ![kiali-graph](https://github.com/airavata-courses/CAPtivate/blob/release/project-3.2/docs/Istio-Images/kiali_overall.PNG)
