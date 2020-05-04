@@ -37,6 +37,8 @@ Doubts related to problems that we tried to solve was discussed during the class
 
 * **Handling Server Overloads**
 
+![Circuit-breaking-kiali](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/circuit-breaking.png)
+
 ### Evaluation:
 
 Steps to reproduce our experiments can be found in [here](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-3.2-:-Setup) 
