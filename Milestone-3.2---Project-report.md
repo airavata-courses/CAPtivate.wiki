@@ -72,6 +72,10 @@ Steps to reproduce our experiments can be found in [here](https://github.com/air
 
   * [https://github.com/airavata-courses/CAPtivate/issues/113](https://github.com/airavata-courses/CAPtivate/issues/113)
 
+  * [https://github.com/airavata-courses/CAPtivate/issues/119](https://github.com/airavata-courses/CAPtivate/issues/119)
+
+  * [https://github.com/airavata-courses/CAPtivate/issues/122](https://github.com/airavata-courses/CAPtivate/issues/122)
+  
 * **Rasmitha Koduru**
 
   * [https://github.com/airavata-courses/CAPtivate/issues/111](https://github.com/airavata-courses/CAPtivate/issues/111)
