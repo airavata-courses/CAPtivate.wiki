@@ -58,6 +58,10 @@ Jmeter result
 
 ![jmeter](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/jmeter_table_circuitbr.PNG)
 
+Circuit breaking with 503 response
+
+![503-jmeter](https://github.com/airavata-courses/CAPtivate/blob/deploy/user-interface/docs/Istio-Images/jmeter_circuit_breaking.PNG)
+
 ### Evaluation:
 
 Steps to reproduce our experiments can be found in [here](https://github.com/airavata-courses/CAPtivate/wiki/Milestone-3.2-:-Setup) 
