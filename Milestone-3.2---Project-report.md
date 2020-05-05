@@ -43,7 +43,7 @@ Initially we manually injected sidecar to the services and tested it on the VM. 
 
 **Canary Deployment**
   
-  To achieve canary deployment we followed the following rules
+  To achieve canary deployment we followed the following rules for the UI service.
   
   1. Create a Gateway for the system using the mesh-gateway.yaml file. We open up the gateway to all hosts. This gateway creates the istio-ingress gateway of our system.  
 
@@ -57,11 +57,26 @@ Initially we manually injected sidecar to the services and tested it on the VM. 
 
   6. Test the new version by passing less traffic and ensure that the new version does not break and gradually increase the traffic. This can be configured in the ui-vs-traffic.yaml  
 
-  7. As a prototype we have done all our experimental implementations with the UI microservice of our system.
+  7. As a prototype, we have done all our experimental implementations with the UI microservice of our system.
+
+  To test various traffic routing loads, the following steps were taken.
+
+  - Change different combinations of weights pertaining to the old and new service versions in the virtual services
+  - Re-apply the ui-vs-traffic.yaml service configuration to the cluster.
+  - Hit the URL for the gateway and the UI service to check manually if different versions get displayed.
+  - Check the Kiali dashboard to see if the services were deployed with multiple versions or not.
+![kiali-graph-ui](https://github.com/airavata-courses/CAPtivate/blob/feature/canary-deployment-istio/docs/kiali.PNG)
+  - Check the Grafana dashboard to compare the traffic distribution in the old and new versions.
+
+  Troubleshooting of the traffic routing issues to both versions involved the following process.
+
+  - Kiali dashboard provided routing information with features like Traffic Animation, edge labeling denoting requests distribution between versions of the service. This helped to visualize how the traffic actually was getting distributed between the old and new versions of the UI.
+  - To further granularize the problem, Grafana Dashboard was utilized to monitor the actual amount of traffic being routed to different versions. The service and workload dashboards were used to see graphs charting the workloads on the services, i.e. the traffic directed to each service. This was used to realize if the number of requests directed to different versions was the same as that defined in the virtual service and destination rule for the UI service or not.
+Since manually checking the difference in services is not possible because the division in workload is not precise and would contain some randomness, collecting and reading data over time helped in monitoring and assessing the actual distribution
 
 **Integrating Observability/Monitoring  Tools**
 
-Grafana is a general purpose dashboard and graph composer. It's focused on providing rich ways to visualize time series metrics, mainly though graphs but supports other ways to visualize data through a pluggable panel architecture. And Kiali is used Service mesh observability and configuration. It is an observability console for Istio with service mesh configuration capabilities. It helps to understand the structure of the service mesh by inferring the topology, and also provides the health of the mesh.
+Grafana is a general-purpose dashboard and graph composer. It's focused on providing rich ways to visualize time series metrics, mainly though graphs but supports other ways to visualize data through a pluggable panel architecture. And Kiali is used Service mesh observability and configuration. It is an observability console for Istio with service mesh configuration capabilities. It helps to understand the structure of the service mesh by inferring the topology, and also provides the health of the mesh.
 
 We have installed the demo profile for istio which provides kiali, grafana and tracing options.
 
