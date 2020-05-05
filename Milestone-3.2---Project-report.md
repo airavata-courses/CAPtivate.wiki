@@ -149,7 +149,7 @@ Circuit breaking with 503 response
 
 ### Conclusions and learnings
 
-Overall we got a really deep understanding of the service mesh technology and side-car injection and how it can be potentially used to address multitudes of problems that we face in an application having cloud native microservice architecture. We also understood how this opens up a whole new paradigm of thinking about web applications. Overall we had an 
+Overall we got a really deep understanding of the service mesh technology and side-car injection and how it can be potentially used to address multitudes of problems that we face in an application having cloud native microservice architecture. We also understood how this opens up a whole new paradigm of thinking about web applications. Overall we got a good experience learning to build scalable, fault tolerant systems with the help of concepts from distributed systems
 
 ### Evaluation:
 
