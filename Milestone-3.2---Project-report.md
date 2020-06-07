@@ -65,7 +65,6 @@ Initially we manually injected sidecar to the services and tested it on the VM. 
   - Re-apply the ui-vs-traffic.yaml service configuration to the cluster.
   - Hit the URL for the gateway and the UI service to check manually if different versions get displayed.
   - Check the Kiali dashboard to see if the services were deployed with multiple versions or not.
-![kiali-graph-ui](https://github.com/airavata-courses/CAPtivate/blob/feature/canary-deployment-istio/docs/kiali.PNG)
   - Check the Grafana dashboard to compare the traffic distribution in the old and new versions.
 
   Troubleshooting of the traffic routing issues to both versions involved the following process.
